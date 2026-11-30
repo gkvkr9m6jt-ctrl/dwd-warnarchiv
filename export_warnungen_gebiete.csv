@@ -118,7 +118,7 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-11-29T20:02:43+00:00;2026-11-30T04:51:53+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796038320000.d39d0106-5ae3-4952-a323-ae42160c0ea9.DEU;2026-11-30T12:32:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-30T12:32:00+01:00;2026-11-30T20:00:00+01:00;2026-12-01T10:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -3 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-3 [°C];2026-11-30T11:31:18+00:00;2026-11-30T20:03:16+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-3 [°C];2026-11-30T11:31:18+00:00;2026-11-30T20:56:22+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -238,7 +238,7 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-11-29T20:02:43+00:00;2026-11-30T04:51:53+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796038320000.d39d0106-5ae3-4952-a323-ae42160c0ea9.DEU;2026-11-30T12:32:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-30T12:32:00+01:00;2026-11-30T20:00:00+01:00;2026-12-01T10:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -3 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-3 [°C];2026-11-30T11:31:18+00:00;2026-11-30T20:03:16+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-3 [°C];2026-11-30T11:31:18+00:00;2026-11-30T20:56:22+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -349,4 +349,4 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-11-29T20:02:43+00:00;2026-11-30T04:51:53+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796038320000.d39d0106-5ae3-4952-a323-ae42160c0ea9.DEU;2026-11-30T12:32:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-30T12:32:00+01:00;2026-11-30T20:00:00+01:00;2026-12-01T10:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -3 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-3 [°C];2026-11-30T11:31:18+00:00;2026-11-30T20:03:16+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-3 [°C];2026-11-30T11:31:18+00:00;2026-11-30T20:56:22+00:00
