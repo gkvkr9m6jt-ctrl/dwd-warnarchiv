@@ -175,16 +175,16 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T03:52:23+00:00;2026-12-06T08:57:48+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796557320000.9d9144ff-31c5-498b-8432-d15401547b93.DEU;2026-12-06T12:42:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-06T12:42:00+01:00;2026-12-06T16:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt mäßiger Frost zwischen -3 °C und -8 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-06T23:53:17+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T01:24:02+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU;2026-12-06T19:46:00+01:00;Alert;Actual;;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T19:46:00+01:00;2026-12-06T19:46:00+01:00;2026-12-07T08:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 100 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<100 [m];2026-12-06T18:45:42+00:00;2026-12-06T21:16:27+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796591880000.a32f9518-d3e3-4366-b892-9dc95a6986c3.DEU;2026-12-06T22:18:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU,2026-12-06T19:46:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T22:18:00+01:00;2026-12-06T22:18:00+01:00;2026-12-07T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T21:17:48+00:00;2026-12-06T23:53:17+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T21:17:48+00:00;2026-12-07T01:24:02+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796592120000.c5bce7e5-0343-4f17-add9-b8ff67191ece.DEU;2026-12-06T22:22:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-06T22:22:00+01:00;2026-12-06T22:22:00+01:00;2026-12-07T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T21:21:43+00:00;2026-12-06T23:53:17+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T21:21:43+00:00;2026-12-07T01:24:02+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -346,16 +346,16 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T03:46:04+00:00;2026-12-06T08:57:48+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796557320000.9d9144ff-31c5-498b-8432-d15401547b93.DEU;2026-12-06T12:42:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-06T12:42:00+01:00;2026-12-06T16:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt mäßiger Frost zwischen -3 °C und -8 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-06T23:53:17+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T01:24:02+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU;2026-12-06T19:46:00+01:00;Alert;Actual;;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T19:46:00+01:00;2026-12-06T19:46:00+01:00;2026-12-07T08:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 100 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<100 [m];2026-12-06T18:45:42+00:00;2026-12-06T21:16:27+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796591880000.a32f9518-d3e3-4366-b892-9dc95a6986c3.DEU;2026-12-06T22:18:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU,2026-12-06T19:46:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T22:18:00+01:00;2026-12-06T22:18:00+01:00;2026-12-07T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T21:17:48+00:00;2026-12-06T23:53:17+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T21:17:48+00:00;2026-12-07T01:24:02+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796592120000.c5bce7e5-0343-4f17-add9-b8ff67191ece.DEU;2026-12-06T22:22:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-06T22:22:00+01:00;2026-12-06T22:22:00+01:00;2026-12-07T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T21:21:43+00:00;2026-12-06T23:53:17+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T21:21:43+00:00;2026-12-07T01:24:02+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -517,13 +517,13 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T04:30:48+00:00;2026-12-06T08:57:48+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796557320000.9d9144ff-31c5-498b-8432-d15401547b93.DEU;2026-12-06T12:42:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-06T12:42:00+01:00;2026-12-06T16:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt mäßiger Frost zwischen -3 °C und -8 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-06T23:53:17+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T01:24:02+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU;2026-12-06T19:46:00+01:00;Alert;Actual;;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T19:46:00+01:00;2026-12-06T19:46:00+01:00;2026-12-07T08:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 100 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<100 [m];2026-12-06T18:45:42+00:00;2026-12-06T21:16:27+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796591880000.a32f9518-d3e3-4366-b892-9dc95a6986c3.DEU;2026-12-06T22:18:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU,2026-12-06T19:46:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T22:18:00+01:00;2026-12-06T22:18:00+01:00;2026-12-07T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T21:17:48+00:00;2026-12-06T23:53:17+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T21:17:48+00:00;2026-12-07T01:24:02+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796592120000.c5bce7e5-0343-4f17-add9-b8ff67191ece.DEU;2026-12-06T22:22:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-06T22:22:00+01:00;2026-12-06T22:22:00+01:00;2026-12-07T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T21:21:43+00:00;2026-12-06T23:53:17+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T21:21:43+00:00;2026-12-07T01:24:02+00:00
