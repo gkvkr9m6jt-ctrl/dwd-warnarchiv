@@ -175,7 +175,7 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T03:52:23+00:00;2026-12-06T08:57:48+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796557320000.9d9144ff-31c5-498b-8432-d15401547b93.DEU;2026-12-06T12:42:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-06T12:42:00+01:00;2026-12-06T16:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt mäßiger Frost zwischen -3 °C und -8 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T08:52:58+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T10:21:12+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU;2026-12-06T19:46:00+01:00;Alert;Actual;;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T19:46:00+01:00;2026-12-06T19:46:00+01:00;2026-12-07T08:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 100 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<100 [m];2026-12-06T18:45:42+00:00;2026-12-06T21:16:27+00:00
@@ -190,7 +190,15 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:42:59+00:00;2026-12-07T08:52:58+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796633280000.6460677d-5a11-40c4-a233-c6becc527c03.DEU;2026-12-07T09:48:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-07T09:48:00+01:00;2026-12-07T10:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:47:44+00:00;2026-12-07T08:52:58+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:47:44+00:00;2026-12-07T10:21:12+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796634600000.93e3f63b-c1bf-4865-aa9f-f31e661a8259.DEU;2026-12-07T10:10:00+01:00;Alert;Actual;;VORABINFORMATION GLATTEIS;85;SLIPPERINESS;Severe;Future;Likely;Prepare;2026-12-07T10:10:00+01:00;2026-12-08T04:00:00+01:00;2026-12-09T00:00:00+01:00;VORABINFORMATION UNWETTER vor GLATTEIS;In der Nacht zum Dienstag zieht von Norden Regen auf, der auf den frostigen Böden gebietsweise für Glatteis sorgt. Auch tagsüber besteht weiterhin erhöhte Glatteisgefahr. In der Nacht zum Mittwoch geht der Regen voraussichtlich in Schnee über.;"Dies ist ein Hinweis auf eine Wetterlage mit hohem Unwetterpotential. Er soll die rechtzeitige Vorbereitung von Schutzmaßnahmen ermöglichen.
+
+Hilfestellung unter: https://www.dwd.de/handlungsempfehlungen-vorabinformation
+
+Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-07T09:09:32+00:00;2026-12-07T10:21:12+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796636640000.4a5652f2-7a4b-4665-b3f4-37898315163c.DEU;2026-12-07T10:44:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-07T10:44:00+01:00;2026-12-07T12:00:00+01:00;2026-12-07T16:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost zwischen -1 °C und -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
+Handlungsempfehlungen: 
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-1 - -4 [°C];2026-12-07T09:43:18+00:00;2026-12-07T10:21:12+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -352,7 +360,7 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-06T03:46:04+00:00;2026-12-06T08:57:48+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796557320000.9d9144ff-31c5-498b-8432-d15401547b93.DEU;2026-12-06T12:42:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-06T12:42:00+01:00;2026-12-06T16:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt mäßiger Frost zwischen -3 °C und -8 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T08:52:58+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T10:21:12+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU;2026-12-06T19:46:00+01:00;Alert;Actual;;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T19:46:00+01:00;2026-12-06T19:46:00+01:00;2026-12-07T08:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 100 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<100 [m];2026-12-06T18:45:42+00:00;2026-12-06T21:16:27+00:00
@@ -367,7 +375,15 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:42:59+00:00;2026-12-07T08:52:58+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796633280000.6460677d-5a11-40c4-a233-c6becc527c03.DEU;2026-12-07T09:48:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-07T09:48:00+01:00;2026-12-07T10:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:47:44+00:00;2026-12-07T08:52:58+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:47:44+00:00;2026-12-07T10:21:12+00:00
+Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796634600000.93e3f63b-c1bf-4865-aa9f-f31e661a8259.DEU;2026-12-07T10:10:00+01:00;Alert;Actual;;VORABINFORMATION GLATTEIS;85;SLIPPERINESS;Severe;Future;Likely;Prepare;2026-12-07T10:10:00+01:00;2026-12-08T04:00:00+01:00;2026-12-09T00:00:00+01:00;VORABINFORMATION UNWETTER vor GLATTEIS;In der Nacht zum Dienstag zieht von Norden Regen auf, der auf den frostigen Böden gebietsweise für Glatteis sorgt. Auch tagsüber besteht weiterhin erhöhte Glatteisgefahr. In der Nacht zum Mittwoch geht der Regen voraussichtlich in Schnee über.;"Dies ist ein Hinweis auf eine Wetterlage mit hohem Unwetterpotential. Er soll die rechtzeitige Vorbereitung von Schutzmaßnahmen ermöglichen.
+
+Hilfestellung unter: https://www.dwd.de/handlungsempfehlungen-vorabinformation
+
+Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-07T09:09:32+00:00;2026-12-07T10:21:12+00:00
+Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796636640000.4a5652f2-7a4b-4665-b3f4-37898315163c.DEU;2026-12-07T10:44:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-07T10:44:00+01:00;2026-12-07T12:00:00+01:00;2026-12-07T16:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost zwischen -1 °C und -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
+Handlungsempfehlungen: 
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-1 - -4 [°C];2026-12-07T09:43:18+00:00;2026-12-07T10:21:12+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -529,7 +545,7 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-06T04:30:48+00:00;2026-12-06T08:57:48+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796557320000.9d9144ff-31c5-498b-8432-d15401547b93.DEU;2026-12-06T12:42:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-06T12:42:00+01:00;2026-12-06T16:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt mäßiger Frost zwischen -3 °C und -8 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T08:52:58+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-3 - -8 [°C];2026-12-06T11:41:52+00:00;2026-12-07T10:21:12+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796582760000.34266976-b2cc-4cec-a1e1-98417cfc5471.DEU;2026-12-06T19:46:00+01:00;Alert;Actual;;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-06T19:46:00+01:00;2026-12-06T19:46:00+01:00;2026-12-07T08:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 100 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<100 [m];2026-12-06T18:45:42+00:00;2026-12-06T21:16:27+00:00
@@ -544,4 +560,12 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:42:59+00:00;2026-12-07T08:52:58+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796633280000.6460677d-5a11-40c4-a233-c6becc527c03.DEU;2026-12-07T09:48:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-07T09:48:00+01:00;2026-12-07T10:00:00+01:00;2026-12-07T12:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:47:44+00:00;2026-12-07T08:52:58+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-07T08:47:44+00:00;2026-12-07T10:21:12+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796634600000.93e3f63b-c1bf-4865-aa9f-f31e661a8259.DEU;2026-12-07T10:10:00+01:00;Alert;Actual;;VORABINFORMATION GLATTEIS;85;SLIPPERINESS;Severe;Future;Likely;Prepare;2026-12-07T10:10:00+01:00;2026-12-08T04:00:00+01:00;2026-12-09T00:00:00+01:00;VORABINFORMATION UNWETTER vor GLATTEIS;In der Nacht zum Dienstag zieht von Norden Regen auf, der auf den frostigen Böden gebietsweise für Glatteis sorgt. Auch tagsüber besteht weiterhin erhöhte Glatteisgefahr. In der Nacht zum Mittwoch geht der Regen voraussichtlich in Schnee über.;"Dies ist ein Hinweis auf eine Wetterlage mit hohem Unwetterpotential. Er soll die rechtzeitige Vorbereitung von Schutzmaßnahmen ermöglichen.
+
+Hilfestellung unter: https://www.dwd.de/handlungsempfehlungen-vorabinformation
+
+Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-07T09:09:32+00:00;2026-12-07T10:21:12+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796636640000.4a5652f2-7a4b-4665-b3f4-37898315163c.DEU;2026-12-07T10:44:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-07T10:44:00+01:00;2026-12-07T12:00:00+01:00;2026-12-07T16:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost zwischen -1 °C und -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
+Handlungsempfehlungen: 
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=-1 - -4 [°C];2026-12-07T09:43:18+00:00;2026-12-07T10:21:12+00:00
