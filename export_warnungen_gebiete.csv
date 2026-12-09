@@ -221,7 +221,7 @@ Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796721660000.06be9bf9-6c1e-473
 
 Hilfestellung unter: https://www.dwd.de/handlungsempfehlungen-vorabinformation
 
-Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-08T09:20:08+00:00;2026-12-09T03:20:59+00:00
+Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-08T09:20:08+00:00;2026-12-09T05:41:34+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796727600000.640b5b77-e353-4eab-9e9b-f81901dc2ddb.DEU;2026-12-08T12:00:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796710320000.80dc5189-3a47-4d05-9205-816ae215d578.DEU,2026-12-08T07:12:00+01:00;GLATTEIS;85;BLACK_ICE;Severe;Immediate;Likely;AllClear;2026-12-08T12:00:00+01:00;2026-12-08T07:12:00+01:00;2026-12-08T12:00:00+01:00;AUFHEBUNG der UNWETTERWARNUNG vor GLATTEIS;"Die amtliche Unwetterwarnung vor Glatteis, ausgegeben vom Deutschen Wetterdienst am Dienstag, 08.12.2026 07:12 Uhr,
 gültig von Dienstag, 08.12.2026 07:12 Uhr 
 bis Dienstag, 08.12.2026 12:00 Uhr, 
@@ -230,10 +230,10 @@ wird am Dienstag, 08.12.2026 12:00 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;"cause=freezing rain; ice accretion";2026-12-08T10:59:02+00:00;2026-12-08T10:59:02+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796729580000.07c3bd46-504d-4cec-ad6e-197f3befd9e0.DEU;2026-12-08T12:33:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-08T12:33:00+01:00;2026-12-08T18:00:00+01:00;2026-12-09T10:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -1 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-1 [°C];2026-12-08T11:32:49+00:00;2026-12-09T03:20:59+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-1 [°C];2026-12-08T11:32:49+00:00;2026-12-09T05:41:34+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796730420000.9f89bb1a-93f4-4d83-88db-2fa1f8f7a197.DEU;2026-12-08T12:47:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-08T12:47:00+01:00;2026-12-09T00:00:00+01:00;2026-12-09T06:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-08T11:46:24+00:00;2026-12-09T03:20:59+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-08T11:46:24+00:00;2026-12-09T04:55:24+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796733480000.956a7ad0-e41f-42b7-91ee-f56ee0d32213.DEU;2026-12-08T13:38:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796634600000.93e3f63b-c1bf-4865-aa9f-f31e661a8259.DEU,2026-12-07T10:10:00+01:00;VORABINFORMATION GLATTEIS;85;SLIPPERINESS;Severe;Future;Likely;AllClear;2026-12-08T13:38:00+01:00;2026-12-08T04:00:00+01:00;2026-12-08T13:38:00+01:00;"AUFHEBUNG der VORABINFORMATION UNWETTER
 vor GLATTEIS";"Die Vorabinformation Unwetter vor Glatteis, ausgegeben vom Deutschen Wetterdienst am Montag, 07.12.2026 10:10 Uhr,
 gültig von Dienstag, 08.12.2026 04:00 Uhr 
@@ -243,19 +243,22 @@ wird am Dienstag, 08.12.2026 13:38 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;;2026-12-08T12:37:09+00:00;2026-12-08T12:37:09+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753220000.aed74c24-58aa-487b-9c80-75c018ea7932.DEU;2026-12-08T19:07:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-08T19:07:00+01:00;2026-12-09T12:00:00+01:00;2026-12-09T20:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) aus südwestlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T03:20:59+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T05:41:34+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753520000.d0d1a02f-51cd-40d2-ac34-1e8f25d39d69.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T08:00:00+01:00;2026-12-09T15:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753520000.b9cd07d7-78f1-4672-8bf8-12f90678e7e3.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T06:00:00+01:00;2026-12-09T12:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753520000.354ae4ca-168b-470f-949d-be1f175e7f57.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;MARKANTE GLÄTTE;87;BLACK_ICE;Moderate;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T11:00:00+01:00;2026-12-09T15:00:00+01:00;Amtliche WARNUNG vor MARKANTER GLÄTTE;Es besteht erhöhte Glättegefahr durch gefrierenden Regen.;"Gefahr durch: Glatteis. 
 Handlungsempfehlungen: 
-nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753520000.bae7c33d-d5db-4808-9c19-b1079d564b47.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;MARKANTE GLÄTTE;87;BLACK_ICE;Moderate;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T09:00:00+01:00;2026-12-09T14:00:00+01:00;Amtliche WARNUNG vor MARKANTER GLÄTTE;Es besteht erhöhte Glättegefahr durch gefrierenden Regen.;"Gefahr durch: Glatteis. 
 Handlungsempfehlungen: 
-nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796792580000.5f90984a-f69f-4e71-88bf-458789e3bdf5.DEU;2026-12-09T06:03:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-09T06:03:00+01:00;2026-12-09T06:03:00+01:00;2026-12-09T08:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
+Handlungsempfehlungen: 
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-09T05:02:35+00:00;2026-12-09T05:41:34+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -466,10 +469,10 @@ Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796721660000.06be9bf9-6c1e
 
 Hilfestellung unter: https://www.dwd.de/handlungsempfehlungen-vorabinformation
 
-Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-08T09:20:08+00:00;2026-12-09T03:20:59+00:00
+Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-08T09:20:08+00:00;2026-12-09T05:41:34+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796722800000.f6daaf89-ec31-4564-841d-6355f954d923.DEU;2026-12-08T10:40:00+01:00;Alert;Actual;;MARKANTE GLÄTTE;87;BLACK_ICE;Moderate;Immediate;Likely;Prepare;2026-12-08T10:40:00+01:00;2026-12-08T12:00:00+01:00;2026-12-09T08:00:00+01:00;Amtliche WARNUNG vor MARKANTER GLÄTTE;Es besteht erhöhte Glättegefahr durch gefrierenden Regen.;"Gefahr durch: Glatteis. 
 Handlungsempfehlungen: 
-nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T09:39:53+00:00;2026-12-09T03:20:59+00:00
+nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T09:39:53+00:00;2026-12-09T05:41:34+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796727600000.229b7b2b-9d98-49c9-a908-7971258238a6.DEU;2026-12-08T12:00:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796701140000.85274dc1-d474-4fd1-bca6-3d81d7c615b2.DEU,2026-12-08T04:39:00+01:00;GLATTEIS;85;BLACK_ICE;Severe;Immediate;Likely;AllClear;2026-12-08T12:00:00+01:00;2026-12-08T05:00:00+01:00;2026-12-08T12:00:00+01:00;AUFHEBUNG der UNWETTERWARNUNG vor GLATTEIS;"Die amtliche Unwetterwarnung vor Glatteis, ausgegeben vom Deutschen Wetterdienst am Dienstag, 08.12.2026 04:39 Uhr,
 gültig von Dienstag, 08.12.2026 05:00 Uhr 
 bis Dienstag, 08.12.2026 12:00 Uhr, 
@@ -478,7 +481,7 @@ wird am Dienstag, 08.12.2026 12:00 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;"cause=freezing rain; ice accretion";2026-12-08T10:59:02+00:00;2026-12-08T10:59:02+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796729580000.07c3bd46-504d-4cec-ad6e-197f3befd9e0.DEU;2026-12-08T12:33:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-08T12:33:00+01:00;2026-12-08T18:00:00+01:00;2026-12-09T10:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -1 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-1 [°C];2026-12-08T11:32:49+00:00;2026-12-09T03:20:59+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-1 [°C];2026-12-08T11:32:49+00:00;2026-12-09T05:41:34+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796733480000.956a7ad0-e41f-42b7-91ee-f56ee0d32213.DEU;2026-12-08T13:38:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796634600000.93e3f63b-c1bf-4865-aa9f-f31e661a8259.DEU,2026-12-07T10:10:00+01:00;VORABINFORMATION GLATTEIS;85;SLIPPERINESS;Severe;Future;Likely;AllClear;2026-12-08T13:38:00+01:00;2026-12-08T04:00:00+01:00;2026-12-08T13:38:00+01:00;"AUFHEBUNG der VORABINFORMATION UNWETTER
 vor GLATTEIS";"Die Vorabinformation Unwetter vor Glatteis, ausgegeben vom Deutschen Wetterdienst am Montag, 07.12.2026 10:10 Uhr,
 gültig von Dienstag, 08.12.2026 04:00 Uhr 
@@ -488,13 +491,13 @@ wird am Dienstag, 08.12.2026 13:38 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;;2026-12-08T12:37:09+00:00;2026-12-08T12:37:09+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796753220000.aed74c24-58aa-487b-9c80-75c018ea7932.DEU;2026-12-08T19:07:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-08T19:07:00+01:00;2026-12-09T12:00:00+01:00;2026-12-09T20:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) aus südwestlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T03:20:59+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T05:41:34+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796753520000.b9cd07d7-78f1-4672-8bf8-12f90678e7e3.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T06:00:00+01:00;2026-12-09T12:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796753520000.bae7c33d-d5db-4808-9c19-b1079d564b47.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;MARKANTE GLÄTTE;87;BLACK_ICE;Moderate;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T09:00:00+01:00;2026-12-09T14:00:00+01:00;Amtliche WARNUNG vor MARKANTER GLÄTTE;Es besteht erhöhte Glättegefahr durch gefrierenden Regen.;"Gefahr durch: Glatteis. 
 Handlungsempfehlungen: 
-nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -714,7 +717,7 @@ Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796721660000.06be9bf
 
 Hilfestellung unter: https://www.dwd.de/handlungsempfehlungen-vorabinformation
 
-Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-08T09:20:08+00:00;2026-12-09T03:20:59+00:00
+Das Unwetterereignis wird verbreitet erwartet. Genauere Angaben zu Ort, Gebiet und Zeitpunkt des Ereignisses können erst mit der Ausgabe der amtlichen Unwetterwarnungen erfolgen. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit. Bitte verfolgen Sie die weiteren Wettervorhersagen mit besonderer Aufmerksamkeit.";;2026-12-08T09:20:08+00:00;2026-12-09T05:41:34+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796727600000.640b5b77-e353-4eab-9e9b-f81901dc2ddb.DEU;2026-12-08T12:00:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796710320000.80dc5189-3a47-4d05-9205-816ae215d578.DEU,2026-12-08T07:12:00+01:00;GLATTEIS;85;BLACK_ICE;Severe;Immediate;Likely;AllClear;2026-12-08T12:00:00+01:00;2026-12-08T07:12:00+01:00;2026-12-08T12:00:00+01:00;AUFHEBUNG der UNWETTERWARNUNG vor GLATTEIS;"Die amtliche Unwetterwarnung vor Glatteis, ausgegeben vom Deutschen Wetterdienst am Dienstag, 08.12.2026 07:12 Uhr,
 gültig von Dienstag, 08.12.2026 07:12 Uhr 
 bis Dienstag, 08.12.2026 12:00 Uhr, 
@@ -723,10 +726,10 @@ wird am Dienstag, 08.12.2026 12:00 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;"cause=freezing rain; ice accretion";2026-12-08T10:59:02+00:00;2026-12-08T10:59:02+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796729580000.07c3bd46-504d-4cec-ad6e-197f3befd9e0.DEU;2026-12-08T12:33:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-12-08T12:33:00+01:00;2026-12-08T18:00:00+01:00;2026-12-09T10:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -1 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
-ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-1 [°C];2026-12-08T11:32:49+00:00;2026-12-09T03:20:59+00:00
+ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-1 [°C];2026-12-08T11:32:49+00:00;2026-12-09T05:41:34+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796730420000.9f89bb1a-93f4-4d83-88db-2fa1f8f7a197.DEU;2026-12-08T12:47:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-08T12:47:00+01:00;2026-12-09T00:00:00+01:00;2026-12-09T06:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-08T11:46:24+00:00;2026-12-09T03:20:59+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-08T11:46:24+00:00;2026-12-09T04:55:24+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796733480000.956a7ad0-e41f-42b7-91ee-f56ee0d32213.DEU;2026-12-08T13:38:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796634600000.93e3f63b-c1bf-4865-aa9f-f31e661a8259.DEU,2026-12-07T10:10:00+01:00;VORABINFORMATION GLATTEIS;85;SLIPPERINESS;Severe;Future;Likely;AllClear;2026-12-08T13:38:00+01:00;2026-12-08T04:00:00+01:00;2026-12-08T13:38:00+01:00;"AUFHEBUNG der VORABINFORMATION UNWETTER
 vor GLATTEIS";"Die Vorabinformation Unwetter vor Glatteis, ausgegeben vom Deutschen Wetterdienst am Montag, 07.12.2026 10:10 Uhr,
 gültig von Dienstag, 08.12.2026 04:00 Uhr 
@@ -736,10 +739,10 @@ wird am Dienstag, 08.12.2026 13:38 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;;2026-12-08T12:37:09+00:00;2026-12-08T12:37:09+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796753220000.aed74c24-58aa-487b-9c80-75c018ea7932.DEU;2026-12-08T19:07:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-08T19:07:00+01:00;2026-12-09T12:00:00+01:00;2026-12-09T20:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) aus südwestlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T03:20:59+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T05:41:34+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796753520000.b9cd07d7-78f1-4672-8bf8-12f90678e7e3.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T06:00:00+01:00;2026-12-09T12:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796753520000.bae7c33d-d5db-4808-9c19-b1079d564b47.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;MARKANTE GLÄTTE;87;BLACK_ICE;Moderate;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T09:00:00+01:00;2026-12-09T14:00:00+01:00;Amtliche WARNUNG vor MARKANTER GLÄTTE;Es besteht erhöhte Glättegefahr durch gefrierenden Regen.;"Gefahr durch: Glatteis. 
 Handlungsempfehlungen: 
-nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T03:20:59+00:00
+nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-08T18:11:16+00:00;2026-12-09T05:41:34+00:00
