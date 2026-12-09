@@ -277,7 +277,7 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-09T12:52:17+00:00;2026-12-09T13:50:27+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796838840000.db8de0ba-c217-4791-86bd-6bb6166a30c0.DEU;2026-12-09T18:54:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-09T18:54:00+01:00;2026-12-10T12:00:00+01:00;2026-12-10T22:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T19:15:23+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T20:27:28+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -532,10 +532,10 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-09T12:52:17+00:00;2026-12-09T16:53:22+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796834820000.94d4b084-3c05-425a-a1ab-bbf855e6aa52.DEU;2026-12-09T17:47:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-09T17:47:00+01:00;2026-12-09T18:00:00+01:00;2026-12-09T21:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T19:15:23+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T19:58:08+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796838840000.db8de0ba-c217-4791-86bd-6bb6166a30c0.DEU;2026-12-09T18:54:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-09T18:54:00+01:00;2026-12-10T12:00:00+01:00;2026-12-10T22:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T19:15:23+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T20:27:28+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -799,7 +799,7 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-09T12:52:17+00:00;2026-12-09T16:53:22+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796834820000.94d4b084-3c05-425a-a1ab-bbf855e6aa52.DEU;2026-12-09T17:47:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-09T17:47:00+01:00;2026-12-09T18:00:00+01:00;2026-12-09T21:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T19:15:23+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T19:58:08+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796838840000.db8de0ba-c217-4791-86bd-6bb6166a30c0.DEU;2026-12-09T18:54:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-09T18:54:00+01:00;2026-12-10T12:00:00+01:00;2026-12-10T22:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T19:15:23+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T20:27:28+00:00
