@@ -243,7 +243,7 @@ wird am Dienstag, 08.12.2026 13:38 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;;2026-12-08T12:37:09+00:00;2026-12-08T12:37:09+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753220000.aed74c24-58aa-487b-9c80-75c018ea7932.DEU;2026-12-08T19:07:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-08T19:07:00+01:00;2026-12-09T12:00:00+01:00;2026-12-09T20:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) aus südwestlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T17:39:16+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T18:58:22+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796753520000.d0d1a02f-51cd-40d2-ac34-1e8f25d39d69.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T08:00:00+01:00;2026-12-09T15:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T13:50:27+00:00
@@ -275,6 +275,9 @@ nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im S
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796820780000.19f2b172-cf71-4b94-b38a-93cf2cb9ebfe.DEU;2026-12-09T13:53:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796753520000.354ae4ca-168b-470f-949d-be1f175e7f57.DEU,2026-12-08T19:12:00+01:00;MARKANTE GLÄTTE;87;BLACK_ICE;Moderate;Immediate;Likely;Prepare;2026-12-09T13:53:00+01:00;2026-12-09T11:00:00+01:00;2026-12-09T15:00:00+01:00;Amtliche WARNUNG vor MARKANTER GLÄTTE;Es besteht erhöhte Glättegefahr durch gefrierenden Regen.;"Gefahr durch: Glatteis. 
 Handlungsempfehlungen: 
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-09T12:52:17+00:00;2026-12-09T13:50:27+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796838840000.db8de0ba-c217-4791-86bd-6bb6166a30c0.DEU;2026-12-09T18:54:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-09T18:54:00+01:00;2026-12-10T12:00:00+01:00;2026-12-10T22:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T19:15:23+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -507,7 +510,7 @@ wird am Dienstag, 08.12.2026 13:38 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;;2026-12-08T12:37:09+00:00;2026-12-08T12:37:09+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796753220000.aed74c24-58aa-487b-9c80-75c018ea7932.DEU;2026-12-08T19:07:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-08T19:07:00+01:00;2026-12-09T12:00:00+01:00;2026-12-09T20:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) aus südwestlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T17:39:16+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T18:58:22+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796753520000.b9cd07d7-78f1-4672-8bf8-12f90678e7e3.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T06:00:00+01:00;2026-12-09T12:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T10:54:37+00:00
@@ -529,7 +532,10 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-09T12:52:17+00:00;2026-12-09T16:53:22+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796834820000.94d4b084-3c05-425a-a1ab-bbf855e6aa52.DEU;2026-12-09T17:47:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-09T17:47:00+01:00;2026-12-09T18:00:00+01:00;2026-12-09T21:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T17:39:16+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T19:15:23+00:00
+Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796838840000.db8de0ba-c217-4791-86bd-6bb6166a30c0.DEU;2026-12-09T18:54:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-09T18:54:00+01:00;2026-12-10T12:00:00+01:00;2026-12-10T22:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T19:15:23+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -771,7 +777,7 @@ wird am Dienstag, 08.12.2026 13:38 Uhr, aufgehoben.
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;;2026-12-08T12:37:09+00:00;2026-12-08T12:37:09+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796753220000.aed74c24-58aa-487b-9c80-75c018ea7932.DEU;2026-12-08T19:07:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-08T19:07:00+01:00;2026-12-09T12:00:00+01:00;2026-12-09T20:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) aus südwestlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T17:39:16+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=<60 [km/h]";2026-12-08T18:06:59+00:00;2026-12-09T18:58:22+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796753520000.b9cd07d7-78f1-4672-8bf8-12f90678e7e3.DEU;2026-12-08T19:12:00+01:00;Alert;Actual;;LEICHTER SCHNEEFALL;70;SNOWFALL;Minor;Immediate;Likely;Prepare;2026-12-08T19:12:00+01:00;2026-12-09T06:00:00+01:00;2026-12-09T12:00:00+01:00;Amtliche WARNUNG vor LEICHTEM SCHNEEFALL;Es tritt im Warnzeitraum leichter Schneefall mit Mengen zwischen 1 cm und 3 cm auf. In Staulagen werden Mengen bis 5 cm erreicht. Die Schneefallgrenze steigt auf 1000 Meter. Verbreitet wird es glatt.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen (Schnee/Glätte und mögliche Sichtbehinderungen)";"snowfall=1-3 [cm]; in windward areas=<5 [cm]; snowfall level=rising to 1000 meter";2026-12-08T18:11:16+00:00;2026-12-09T10:54:37+00:00
@@ -793,4 +799,7 @@ Handlungsempfehlungen:
 nicht notwendige Aufenthalte im Freien und Fahrten vermeiden bzw. Verhalten im Straßenverkehr anpassen; Verzögerungen und Behinderungen einplanen";cause=freezing rain;2026-12-09T12:52:17+00:00;2026-12-09T16:53:22+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796834820000.94d4b084-3c05-425a-a1ab-bbf855e6aa52.DEU;2026-12-09T17:47:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-09T17:47:00+01:00;2026-12-09T18:00:00+01:00;2026-12-09T21:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T17:39:16+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-09T16:46:52+00:00;2026-12-09T19:15:23+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796838840000.db8de0ba-c217-4791-86bd-6bb6166a30c0.DEU;2026-12-09T18:54:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-09T18:54:00+01:00;2026-12-10T12:00:00+01:00;2026-12-10T22:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten oberhalb 400 m Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=<60 [km/h]";2026-12-09T17:53:21+00:00;2026-12-09T19:15:23+00:00
