@@ -286,19 +286,19 @@ Handlungsempfehlungen:
 lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=<60 [km/h]; exposed gusts=<70 [km/h]";2026-12-10T17:20:10+00:00;2026-12-11T01:52:02+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796977440000.c3698461-e049-49ce-b6b4-eacc747c6f36.DEU;2026-12-11T09:24:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-11T09:24:00+01:00;2026-12-11T10:00:00+01:00;2026-12-11T18:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus nordwestlicher Richtung auf. In Schauernähe muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-11T08:23:53+00:00;2026-12-11T15:44:49+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-11T08:23:53+00:00;2026-12-11T16:58:54+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796984160000.bc23fb63-88f7-4ee5-a926-4bfd03c9fe1f.DEU;2026-12-11T11:16:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T11:16:00+01:00;2026-12-11T12:00:00+01:00;2026-12-11T20:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht oberhalb 400 m Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen";;2026-12-11T10:15:49+00:00;2026-12-11T10:47:59+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796986500000.ab10e440-125a-4d04-86bf-822d6bcf079b.DEU;2026-12-11T11:55:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796984160000.bc23fb63-88f7-4ee5-a926-4bfd03c9fe1f.DEU,2026-12-11T11:16:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T11:55:00+01:00;2026-12-11T14:00:00+01:00;2026-12-11T20:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht oberhalb 400 m Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-11T10:54:09+00:00;2026-12-11T15:44:49+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-11T10:54:09+00:00;2026-12-11T17:37:43+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796988660000.fd3634ea-1a5c-4617-8519-288ec70e826f.DEU;2026-12-11T12:31:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T12:31:00+01:00;2026-12-11T20:00:00+01:00;2026-12-12T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen";;2026-12-11T11:30:34+00:00;2026-12-11T11:39:49+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1796989380000.12e227fd-ef6a-478c-99f4-56b9fe176b5d.DEU;2026-12-11T12:43:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796988660000.fd3634ea-1a5c-4617-8519-288ec70e826f.DEU,2026-12-11T12:31:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T12:43:00+01:00;2026-12-11T20:00:00+01:00;2026-12-12T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-11T11:42:24+00:00;2026-12-11T15:44:49+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-11T11:42:24+00:00;2026-12-11T17:37:43+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -562,13 +562,13 @@ Handlungsempfehlungen:
 lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=<60 [km/h]; exposed gusts=<70 [km/h]";2026-12-10T17:20:10+00:00;2026-12-11T01:52:02+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796977440000.c3698461-e049-49ce-b6b4-eacc747c6f36.DEU;2026-12-11T09:24:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-11T09:24:00+01:00;2026-12-11T10:00:00+01:00;2026-12-11T18:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus nordwestlicher Richtung auf. In Schauernähe muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-11T08:23:53+00:00;2026-12-11T15:44:49+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-11T08:23:53+00:00;2026-12-11T16:58:54+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796984160000.bc23fb63-88f7-4ee5-a926-4bfd03c9fe1f.DEU;2026-12-11T11:16:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T11:16:00+01:00;2026-12-11T12:00:00+01:00;2026-12-11T20:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht oberhalb 400 m Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen";;2026-12-11T10:15:49+00:00;2026-12-11T10:47:59+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1796986500000.cffbd510-7e4e-4be7-a8aa-f99f319947ee.DEU;2026-12-11T11:55:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796984160000.bc23fb63-88f7-4ee5-a926-4bfd03c9fe1f.DEU,2026-12-11T11:16:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T11:55:00+01:00;2026-12-11T12:00:00+01:00;2026-12-11T20:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht oberhalb 400 m Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-11T10:54:09+00:00;2026-12-11T15:44:49+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-11T10:54:09+00:00;2026-12-11T17:37:43+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -844,13 +844,13 @@ Handlungsempfehlungen:
 lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=<60 [km/h]; exposed gusts=<70 [km/h]";2026-12-10T17:20:10+00:00;2026-12-11T01:52:02+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796977440000.c3698461-e049-49ce-b6b4-eacc747c6f36.DEU;2026-12-11T09:24:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-11T09:24:00+01:00;2026-12-11T10:00:00+01:00;2026-12-11T18:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus nordwestlicher Richtung auf. In Schauernähe muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-11T08:23:53+00:00;2026-12-11T15:44:49+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=north-west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-11T08:23:53+00:00;2026-12-11T16:58:54+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796984160000.bc23fb63-88f7-4ee5-a926-4bfd03c9fe1f.DEU;2026-12-11T11:16:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T11:16:00+01:00;2026-12-11T12:00:00+01:00;2026-12-11T20:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht oberhalb 400 m Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen";;2026-12-11T10:15:49+00:00;2026-12-11T10:47:59+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796986500000.ab10e440-125a-4d04-86bf-822d6bcf079b.DEU;2026-12-11T11:55:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796984160000.bc23fb63-88f7-4ee5-a926-4bfd03c9fe1f.DEU,2026-12-11T11:16:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T11:55:00+01:00;2026-12-11T14:00:00+01:00;2026-12-11T20:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht oberhalb 400 m Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-11T10:54:09+00:00;2026-12-11T15:44:49+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-11T10:54:09+00:00;2026-12-11T17:37:43+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1796988660000.fd3634ea-1a5c-4617-8519-288ec70e826f.DEU;2026-12-11T12:31:00+01:00;Alert;Actual;;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-11T12:31:00+01:00;2026-12-11T20:00:00+01:00;2026-12-12T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen";;2026-12-11T11:30:34+00:00;2026-12-11T11:39:49+00:00
