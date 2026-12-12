@@ -304,7 +304,7 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";;2026-12-11T19:46:22+00:00;2026-12-12T00:23:51+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1797035340000.fafac780-4e1a-4a87-8779-67b599ebc8b6.DEU;2026-12-12T01:29:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797018420000.9372c4f1-f021-4173-82a1-4f39c6b3970d.DEU,2026-12-11T20:47:00+01:00 opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1796989380000.12e227fd-ef6a-478c-99f4-56b9fe176b5d.DEU,2026-12-11T12:43:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-12T01:29:00+01:00;2026-12-12T01:30:00+01:00;2026-12-12T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T01:48:27+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T03:35:52+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -580,7 +580,7 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";;2026-12-11T18:49:39+00:00;2026-12-12T00:23:51+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1797035340000.b0686756-9b96-4592-b03b-8d23f23ff571.DEU;2026-12-12T01:29:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797015000000.e3310bb9-52da-413c-8f77-877da84863e0.DEU,2026-12-11T19:50:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-12T01:29:00+01:00;2026-12-12T01:30:00+01:00;2026-12-12T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T01:48:27+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T03:35:52+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -877,4 +877,4 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";;2026-12-11T18:49:39+00:00;2026-12-12T00:23:51+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1797035340000.b0686756-9b96-4592-b03b-8d23f23ff571.DEU;2026-12-12T01:29:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797015000000.e3310bb9-52da-413c-8f77-877da84863e0.DEU,2026-12-11T19:50:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-12T01:29:00+01:00;2026-12-12T01:30:00+01:00;2026-12-12T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T01:48:27+00:00
+Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T03:35:52+00:00
