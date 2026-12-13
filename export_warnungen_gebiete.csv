@@ -307,7 +307,7 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T08:58:17+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1797093600000.a81e0330-93f1-48a5-b6bb-3f64dc156362.DEU;2026-12-12T17:40:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-12T17:40:00+01:00;2026-12-13T09:00:00+01:00;2026-12-14T00:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten zwischen 50 km/h (14 m/s, 28 kn, Bft 7) und 60 km/h (17 m/s, 33 kn, Bft 7) aus westlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=west; gusts=50-60 [km/h]; exposed gusts=~65 [km/h]";2026-12-12T16:39:16+00:00;2026-12-13T11:25:43+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=west; gusts=50-60 [km/h]; exposed gusts=~65 [km/h]";2026-12-12T16:39:16+00:00;2026-12-13T13:27:48+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -589,7 +589,7 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";;2026-12-12T13:31:32+00:00;2026-12-12T21:53:33+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1797093600000.a81e0330-93f1-48a5-b6bb-3f64dc156362.DEU;2026-12-12T17:40:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-12T17:40:00+01:00;2026-12-13T09:00:00+01:00;2026-12-14T00:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten zwischen 50 km/h (14 m/s, 28 kn, Bft 7) und 60 km/h (17 m/s, 33 kn, Bft 7) aus westlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=west; gusts=50-60 [km/h]; exposed gusts=~65 [km/h]";2026-12-12T16:39:16+00:00;2026-12-13T11:25:43+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=west; gusts=50-60 [km/h]; exposed gusts=~65 [km/h]";2026-12-12T16:39:16+00:00;2026-12-13T13:27:48+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1797112740000.92a69ab4-124d-4dde-bb37-7fa3a064e90a.DEU;2026-12-12T22:59:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797082320000.06d12d3f-4f00-418c-bdc4-2e5a9db3375d.DEU,2026-12-12T14:32:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-12T22:59:00+01:00;2026-12-12T22:59:00+01:00;2026-12-13T08:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
 Verhalten im Straßenverkehr anpassen";;2026-12-12T21:58:35+00:00;2026-12-13T00:42:04+00:00
@@ -895,4 +895,4 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";;2026-12-12T00:28:38+00:00;2026-12-12T08:58:17+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1797093600000.a81e0330-93f1-48a5-b6bb-3f64dc156362.DEU;2026-12-12T17:40:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-12T17:40:00+01:00;2026-12-13T09:00:00+01:00;2026-12-14T00:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten zwischen 50 km/h (14 m/s, 28 kn, Bft 7) und 60 km/h (17 m/s, 33 kn, Bft 7) aus westlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
 Handlungsempfehlungen: 
-lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=west; gusts=50-60 [km/h]; exposed gusts=~65 [km/h]";2026-12-12T16:39:16+00:00;2026-12-13T11:25:43+00:00
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=west; gusts=50-60 [km/h]; exposed gusts=~65 [km/h]";2026-12-12T16:39:16+00:00;2026-12-13T13:27:48+00:00
