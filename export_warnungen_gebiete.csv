@@ -652,7 +652,7 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-19T03:32:51+00:00;2026-12-19T04:09:36+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1797653760000.a49810d2-0dbe-4e9e-a3a3-4cb706234edb.DEU;2026-12-19T05:16:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797651180000.1413446a-1b3e-4545-bb64-50be911106bd.DEU,2026-12-19T04:33:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-19T05:16:00+01:00;2026-12-19T04:33:00+01:00;2026-12-19T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-19T04:15:56+00:00;2026-12-19T08:41:41+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-19T04:15:56+00:00;2026-12-19T08:52:31+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
