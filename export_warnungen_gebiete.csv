@@ -337,7 +337,7 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-20T21:56:46+00:00;2026-12-21T00:49:26+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1797814740000.01cb67df-629e-455f-9616-379008946375.DEU;2026-12-21T01:59:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797803820000.56373e41-8add-48e5-8e01-2928de694778.DEU,2026-12-20T22:57:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-21T01:59:00+01:00;2026-12-21T02:00:00+01:00;2026-12-21T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-21T00:58:22+00:00;2026-12-21T02:55:56+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-21T00:58:22+00:00;2026-12-21T03:57:26+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -1006,4 +1006,4 @@ Handlungsempfehlungen:
 Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-20T21:56:46+00:00;2026-12-21T00:49:26+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1797814740000.01cb67df-629e-455f-9616-379008946375.DEU;2026-12-21T01:59:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797803820000.56373e41-8add-48e5-8e01-2928de694778.DEU,2026-12-20T22:57:00+01:00;GLÄTTE;84;SLIPPERINESS;Minor;Immediate;Likely;Prepare;2026-12-21T01:59:00+01:00;2026-12-21T02:00:00+01:00;2026-12-21T10:00:00+01:00;Amtliche WARNUNG vor GLÄTTE;Es besteht vereinzelt Glättegefahr.;"Hinweis auf: Rutschgefahr. 
 Handlungsempfehlungen: 
-Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-21T00:58:22+00:00;2026-12-21T02:55:56+00:00
+Verhalten im Straßenverkehr anpassen";occurrence=isolated;2026-12-21T00:58:22+00:00;2026-12-21T03:57:26+00:00
