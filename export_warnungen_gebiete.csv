@@ -343,7 +343,16 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-22T18:52:51+00:00;2026-12-23T02:44:41+00:00
 Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1797994140000.8bd5da10-7f65-448c-99fd-8abbb412f1ee.DEU;2026-12-23T03:49:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797965580000.e1fa6e9d-b7c4-420c-83c6-3c0c97c45edb.DEU,2026-12-22T19:53:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-23T03:49:00+01:00;2026-12-23T03:49:00+01:00;2026-12-23T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-23T02:48:22+00:00;2026-12-23T03:13:21+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-23T02:48:22+00:00;2026-12-23T06:06:51+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1798021020000.99911c55-490d-4fd4-8671-3d87e6e4a7b9.DEU;2026-12-23T11:17:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-23T11:17:00+01:00;2026-12-24T00:00:00+01:00;2026-12-24T18:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-23T10:16:23+00:00;2026-12-23T11:25:26+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1798006140000.78a254b1-cce0-4671-81e1-16e2d435e169.DEU;2026-12-23T07:09:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797994140000.8bd5da10-7f65-448c-99fd-8abbb412f1ee.DEU,2026-12-23T03:49:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;AllClear;2026-12-23T07:09:00+01:00;2026-12-23T03:49:00+01:00;2026-12-23T07:09:00+01:00;AUFHEBUNG der WARNUNG vor NEBEL;"Die amtliche Wetterwarnung vor NEBEL, ausgegeben vom Deutschen Wetterdienst am Mittwoch, 23.12.2026 03:49 Uhr,
+gültig von Mittwoch, 23.12.2026 03:49 Uhr 
+bis Mittwoch, 23.12.2026 10:00 Uhr, 
+wird am Mittwoch, 23.12.2026 07:09 Uhr, aufgehoben.
+
+Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;visibility=<150 [m];2026-12-23T06:08:06+00:00;2026-12-23T06:08:06+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -682,7 +691,16 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-22T18:52:51+00:00;2026-12-23T02:44:41+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1797994140000.8bd5da10-7f65-448c-99fd-8abbb412f1ee.DEU;2026-12-23T03:49:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797965580000.e1fa6e9d-b7c4-420c-83c6-3c0c97c45edb.DEU,2026-12-22T19:53:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-23T03:49:00+01:00;2026-12-23T03:49:00+01:00;2026-12-23T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-23T02:48:22+00:00;2026-12-23T03:13:21+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-23T02:48:22+00:00;2026-12-23T06:06:51+00:00
+Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1798021020000.99911c55-490d-4fd4-8671-3d87e6e4a7b9.DEU;2026-12-23T11:17:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-23T11:17:00+01:00;2026-12-24T00:00:00+01:00;2026-12-24T18:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-23T10:16:23+00:00;2026-12-23T11:25:26+00:00
+Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1798006140000.78a254b1-cce0-4671-81e1-16e2d435e169.DEU;2026-12-23T07:09:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797994140000.8bd5da10-7f65-448c-99fd-8abbb412f1ee.DEU,2026-12-23T03:49:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;AllClear;2026-12-23T07:09:00+01:00;2026-12-23T03:49:00+01:00;2026-12-23T07:09:00+01:00;AUFHEBUNG der WARNUNG vor NEBEL;"Die amtliche Wetterwarnung vor NEBEL, ausgegeben vom Deutschen Wetterdienst am Mittwoch, 23.12.2026 03:49 Uhr,
+gültig von Mittwoch, 23.12.2026 03:49 Uhr 
+bis Mittwoch, 23.12.2026 10:00 Uhr, 
+wird am Mittwoch, 23.12.2026 07:09 Uhr, aufgehoben.
+
+Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;visibility=<150 [m];2026-12-23T06:08:06+00:00;2026-12-23T06:08:06+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -1024,4 +1042,13 @@ Handlungsempfehlungen:
 Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-22T18:52:51+00:00;2026-12-23T02:44:41+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1797994140000.8bd5da10-7f65-448c-99fd-8abbb412f1ee.DEU;2026-12-23T03:49:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797965580000.e1fa6e9d-b7c4-420c-83c6-3c0c97c45edb.DEU,2026-12-22T19:53:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;Prepare;2026-12-23T03:49:00+01:00;2026-12-23T03:49:00+01:00;2026-12-23T10:00:00+01:00;Amtliche WARNUNG vor NEBEL;Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.;"Hinweis auf: mögliche starke Sichteinschränkungen. 
 Handlungsempfehlungen: 
-Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-23T02:48:22+00:00;2026-12-23T03:13:21+00:00
+Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen";visibility=<150 [m];2026-12-23T02:48:22+00:00;2026-12-23T06:06:51+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1798021020000.99911c55-490d-4fd4-8671-3d87e6e4a7b9.DEU;2026-12-23T11:17:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-23T11:17:00+01:00;2026-12-24T00:00:00+01:00;2026-12-24T18:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) anfangs aus südwestlicher, später aus westlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=~55 [km/h]; exposed gusts=~65 [km/h]";2026-12-23T10:16:23+00:00;2026-12-23T11:25:26+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1798006140000.78a254b1-cce0-4671-81e1-16e2d435e169.DEU;2026-12-23T07:09:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1797994140000.8bd5da10-7f65-448c-99fd-8abbb412f1ee.DEU,2026-12-23T03:49:00+01:00;NEBEL;59;FOG;Minor;Immediate;Likely;AllClear;2026-12-23T07:09:00+01:00;2026-12-23T03:49:00+01:00;2026-12-23T07:09:00+01:00;AUFHEBUNG der WARNUNG vor NEBEL;"Die amtliche Wetterwarnung vor NEBEL, ausgegeben vom Deutschen Wetterdienst am Mittwoch, 23.12.2026 03:49 Uhr,
+gültig von Mittwoch, 23.12.2026 03:49 Uhr 
+bis Mittwoch, 23.12.2026 10:00 Uhr, 
+wird am Mittwoch, 23.12.2026 07:09 Uhr, aufgehoben.
+
+Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;visibility=<150 [m];2026-12-23T06:08:06+00:00;2026-12-23T06:08:06+00:00
