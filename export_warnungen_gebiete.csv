@@ -362,6 +362,12 @@ bis Montag, 28.12.2026 18:00 Uhr,
 wird am Montag, 28.12.2026 15:27 Uhr, aufgehoben.
 
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=~55 [km/h]; exposed gusts=<65 [km/h]";2026-12-28T14:26:17+00:00;2026-12-28T14:26:17+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1798621500000.1d73ad04-16f1-49a6-bd27-25ccec72b7d6.DEU;2026-12-30T10:05:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-30T10:05:00+01:00;2026-12-31T11:00:00+01:00;2026-12-31T16:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 70 km/h (20 m/s, 38 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=~55 [km/h]; exposed gusts=<70 [km/h]";2026-12-30T09:04:28+00:00;2026-12-30T09:09:06+00:00
+Kreis Kitzingen;109675000;2.49.0.0.276.0.DWD.PVW.1798621920000.6d70203f-c0f7-4eab-b371-50164f31bf59.DEU;2026-12-30T10:12:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1798621500000.1d73ad04-16f1-49a6-bd27-25ccec72b7d6.DEU,2026-12-30T10:05:00+01:00;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-30T10:12:00+01:00;2026-12-31T11:00:00+01:00;2026-12-31T16:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 70 km/h (20 m/s, 38 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=~55 [km/h]; exposed gusts=<70 [km/h]";2026-12-30T09:11:16+00:00;2026-12-30T16:01:25+00:00
 Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -719,6 +725,9 @@ bis Montag, 28.12.2026 18:00 Uhr,
 wird am Montag, 28.12.2026 15:27 Uhr, aufgehoben.
 
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=~55 [km/h]; exposed gusts=<65 [km/h]";2026-12-28T14:26:17+00:00;2026-12-28T14:26:17+00:00
+Kreis Main-Spessart;109677000;2.49.0.0.276.0.DWD.PVW.1798625400000.d2543b09-0727-4519-bca2-b8ab77f5a0fc.DEU;2026-12-30T11:10:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-30T11:10:00+01:00;2026-12-31T11:00:00+01:00;2026-12-31T16:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 70 km/h (20 m/s, 38 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=~55 [km/h]; exposed gusts=<70 [km/h]";2026-12-30T10:09:16+00:00;2026-12-30T16:01:25+00:00
 Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1795260660000.7a1373e2-6820-4da7-a51c-dc57be61425a.DEU;2026-11-21T12:31:00+01:00;Alert;Actual;;FROST;22;FROST;Minor;Immediate;Likely;Prepare;2026-11-21T12:31:00+01:00;2026-11-21T21:00:00+01:00;2026-11-22T09:00:00+01:00;Amtliche WARNUNG vor FROST;Es tritt leichter Frost bis -4 °C auf.;"Hinweis auf: mögliche Frostschäden. 
 Handlungsempfehlungen: 
 ggf. Frostschutzmaßnahmen ergreifen";minimum temperature=>-4 [°C];2026-11-21T11:30:13+00:00;2026-11-22T07:53:14+00:00
@@ -1088,3 +1097,9 @@ bis Montag, 28.12.2026 18:00 Uhr,
 wird am Montag, 28.12.2026 15:27 Uhr, aufgehoben.
 
 Bitte prüfen Sie, ob weitere Warnungen aktiv sind!";;"wind direction=south-west; subsequent wind direction=west; wind direction=south-west; wind direction=west; gusts=~55 [km/h]; exposed gusts=<65 [km/h]";2026-12-28T14:26:17+00:00;2026-12-28T14:26:17+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1798621500000.1d73ad04-16f1-49a6-bd27-25ccec72b7d6.DEU;2026-12-30T10:05:00+01:00;Alert;Actual;;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-30T10:05:00+01:00;2026-12-31T11:00:00+01:00;2026-12-31T16:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 70 km/h (20 m/s, 38 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=~55 [km/h]; exposed gusts=<70 [km/h]";2026-12-30T09:04:28+00:00;2026-12-30T09:09:06+00:00
+Kreis und Stadt Würzburg;909679999;2.49.0.0.276.0.DWD.PVW.1798621920000.6d70203f-c0f7-4eab-b371-50164f31bf59.DEU;2026-12-30T10:12:00+01:00;Update;Actual;opendata@dwd.de,2.49.0.0.276.0.DWD.PVW.1798621500000.1d73ad04-16f1-49a6-bd27-25ccec72b7d6.DEU,2026-12-30T10:05:00+01:00;WINDBÖEN;51;WIND;Minor;Immediate;Likely;Prepare;2026-12-30T10:12:00+01:00;2026-12-31T11:00:00+01:00;2026-12-31T16:00:00+01:00;Amtliche WARNUNG vor WINDBÖEN;Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 70 km/h (20 m/s, 38 kn, Bft 8) gerechnet werden.;"Hinweis auf: umherfliegende leichte Gegenstände. 
+Handlungsempfehlungen: 
+lose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen";"wind direction=south-west; gusts=~55 [km/h]; exposed gusts=<70 [km/h]";2026-12-30T09:11:16+00:00;2026-12-30T16:01:25+00:00
